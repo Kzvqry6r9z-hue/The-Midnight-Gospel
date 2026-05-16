@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clancy Gilroy</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje01">
+
+<div class="capa">
+
+    <h1 class="titulo">Clancy Gilroy</h1>
+
+    <img class="imagenPersonaje" src="personaje01.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto01.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>

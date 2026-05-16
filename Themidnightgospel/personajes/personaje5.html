@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaso Soul Bird</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje5">
+
+<div class="capa">
+
+    <h1 class="titulo">Jason Soul Bird</h1>
+
+    <img class="imagenPersonaje" src="personaje5.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto5.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Derry The Fish</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje3">
+
+<div class="capa">
+
+    <h1 class="titulo">Derry The Fish</h1>
+
+    <img class="imagenPersonaje" src="personaje3.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto3.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>

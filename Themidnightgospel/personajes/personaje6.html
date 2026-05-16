@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Captain bryce</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje6">
+
+<div class="capa">
+
+    <h1 class="titulo">Captain Bryce</h1>
+
+    <img class="imagenPersonaje" src="personaje6.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto6.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Anne Deer-Dog</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje2">
+
+<div class="capa">
+
+    <h1 class="titulo">Anne Deer-Dog</h1>
+
+    <img class="imagenPersonaje" src="personaje2.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto2.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>

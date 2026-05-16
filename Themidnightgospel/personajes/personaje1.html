@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Glasses Man / Little President</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="personaje1">
+
+<div class="capa">
+
+    <h1 class="titulo">Glasses Man / Little President</h1>
+
+    <img class="imagenPersonaje" src="personaje1.jpg">
+
+    <p id="textoPersonaje">Cargando...</p>
+
+</div>
+
+<script>
+fetch("../textos/texto1.txt")
+.then(res => res.text())
+.then(data => {
+    document.getElementById("textoPersonaje").innerText = data;
+})
+.catch(() => {
+    document.getElementById("textoPersonaje").innerText = "ERROR";
+});
+</script>
+
+</body>
+</html>
